@@ -1,0 +1,39 @@
+# Obsidian for TrueNAS, from junkerderprovinz/truenas-apps.
+# Paste it under Apps, Discover Apps, then Install via YAML in the menu beside
+# Custom App, and name the app obsidian.
+#
+# Replace tank with the name of your pool and fill in every value marked
+# "required". Docker creates the folders on the first start. Create datasets
+# for them first if you want snapshots of each one.
+#
+# Built from the Unraid template in junkerderprovinz/unraid-apps. Change the
+# template there, not this file.
+
+services:
+  obsidian:
+    image: junkerderprovinz/obsidian:latest
+    container_name: obsidian
+    restart: unless-stopped
+    shm_size: 1gb
+    ports:
+      - "32191:3001"
+      - "32190:3000"
+      - "27123:27123"
+      - "27124:27124"
+    volumes:
+      - /mnt/tank/apps/obsidian:/config
+    environment:
+      LIVESYNC_COUCHDB_DATABASE: obsidian
+      TZ: Europe/Vienna
+      PUID: "568"
+      PGID: "568"
+      UMASK: "022"
+    labels:
+      homepage.href: ''
+      homepage.group: Productivity
+      homepage.name: Obsidian
+      homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/obsidian/icon.png
+      homepage.description: Notes app on a web desktop
+      glance.name: Obsidian
+      glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/obsidian/icon.png
+      glance.description: Notes app on a web desktop
