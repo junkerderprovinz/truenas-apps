@@ -21,6 +21,7 @@
   "knightloader": {"paths": {"/data/downloads": "/mnt/tank/downloads", "/mnt/user": "/mnt/tank"}},
   "krusader": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32090, "3001": 32091}},
   "lightcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32100, "3001": 32101}},
+  "milvus": {},
   "obsidian": {"ports": {"3000": 32190, "3001": 32191}},
   "opencloud": {},
   "pdfcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32110, "3001": 32111}},
