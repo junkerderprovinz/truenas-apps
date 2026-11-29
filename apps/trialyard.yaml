@@ -1,0 +1,43 @@
+# TrialYard for TrueNAS, from junkerderprovinz/truenas-apps.
+# Paste it under Apps, Discover Apps, then Install via YAML in the menu beside
+# Custom App, and name the app trialyard.
+#
+# Replace tank with the name of your pool and fill in every value marked
+# "required". Docker creates the folders on the first start. Create datasets
+# for them first if you want snapshots of each one.
+#
+# Built from the Unraid template in junkerderprovinz/unraid-apps. Change the
+# template there, not this file.
+
+services:
+  trialyard:
+    image: ghcr.io/junkerderprovinz/trialyard:latest
+    container_name: trialyard
+    restart: unless-stopped
+    privileged: true
+    shm_size: 1gb
+    ports:
+      - "32201:3001"
+      - "32200:3000"
+      - "8080:8080"
+      - "8081:80"
+    volumes:
+      - /mnt/tank/apps/trialyard/config:/config
+    environment:
+      TESTBANK_DOMAIN: test.localhost
+      TESTBANK_SCHEME: http
+      TESTBANK_MAX_AGE: 48h
+      KEYBOARD_LAYOUT: us
+      TZ: Europe/Vienna
+      PUID: "568"
+      PGID: "568"
+      UMASK: "022"
+    labels:
+      homepage.href: ''
+      homepage.group: Tools
+      homepage.name: TrialYard
+      homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/trialyard/icon.png
+      homepage.description: Test desktop and preview bank
+      glance.name: TrialYard
+      glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/trialyard/icon.png
+      glance.description: Test desktop and preview bank

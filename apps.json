@@ -43,6 +43,7 @@
   "standardnotes-webui": {},
   "stellarium": {"ports": {"3000": 32150, "3001": 32151}},
   "trickwork": {},
+  "trialyard": {"ports": {"3000": 32200, "3001": 32201}},
   "vectorcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32160, "3001": 32161}},
   "versitygw": {},
   "weaviate": {},
