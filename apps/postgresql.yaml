@@ -1,0 +1,32 @@
+# PostgreSQL for TrueNAS, from junkerderprovinz/truenas-apps.
+# Paste it under Apps, Discover Apps, then Install via YAML in the menu beside
+# Custom App, and name the app postgresql.
+#
+# Replace tank with the name of your pool and fill in every value marked
+# "required". Docker creates the folders on the first start. Create datasets
+# for them first if you want snapshots of each one.
+#
+# Built from the Unraid template in junkerderprovinz/unraid-apps. Change the
+# template there, not this file.
+
+services:
+  postgresql:
+    image: pgvector/pgvector:pg19
+    container_name: postgresql
+    restart: unless-stopped
+    shm_size: 1g
+    ports:
+      - "5432:5432"
+    volumes:
+      - /mnt/tank/apps/postgresql:/var/lib/postgresql
+    environment:
+      POSTGRES_PASSWORD: ''  # required
+      POSTGRES_USER: postgres
+    labels:
+      homepage.group: Tools
+      homepage.name: PostgreSQL
+      homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/postgresql/icon.png
+      homepage.description: Relational database with pgvector
+      glance.name: PostgreSQL
+      glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/postgresql/icon.png
+      glance.description: Relational database with pgvector

@@ -26,6 +26,7 @@
   "pdfcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32110, "3001": 32111}},
   "photocraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32120, "3001": 32121}},
   "pocket-id": {},
+  "postgresql": {},
   "prusaslicer": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32130, "3001": 32131}},
   "qdrant": {},
   "rustdesk": {},
