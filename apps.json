@@ -4,6 +4,7 @@
   "cadcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32000, "3001": 32001}},
   "cannoncommander": {"paths": {"/mnt": "/mnt"}, "targets": {"/mnt": "/mnt/user"}, "drop_paths": ["/var/local/emhttp", "/boot/config"], "security_opt": ["apparmor:unconfined"]},
   "castleparcel": {},
+  "chroma": {},
   "couchdb": {},
   "deckcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32010, "3001": 32011}},
   "designcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32020, "3001": 32021}},
