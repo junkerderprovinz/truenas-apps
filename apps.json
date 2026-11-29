@@ -41,5 +41,6 @@
   "trickwork": {},
   "vectorcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32160, "3001": 32161}},
   "versitygw": {},
+  "weaviate": {},
   "wordcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32170, "3001": 32171}}
 }
