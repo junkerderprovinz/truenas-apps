@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/junkerderprovinz/truenas-apps/actions/workflows/generate.yml"><img src="https://img.shields.io/github/actions/workflow/status/junkerderprovinz/truenas-apps/generate.yml?branch=main&label=Generate&style=for-the-badge&logo=githubactions&logoColor=white" alt="Generate" height="36"></a>&nbsp;
-  <a href="#apps"><img src="https://img.shields.io/badge/Apps-47-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Apps" height="36"></a>&nbsp;
+  <a href="#apps"><img src="https://img.shields.io/badge/Apps-48-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Apps" height="36"></a>&nbsp;
   <a href="https://github.com/junkerderprovinz/truenas-apps/commits/main"><img src="https://img.shields.io/github/last-commit/junkerderprovinz/truenas-apps?branch=main&style=for-the-badge&logo=git&logoColor=white&label=Updated" alt="Last commit" height="36"></a>&nbsp;
   <a href="https://www.truenas.com/truenas-community-edition/"><img src="https://img.shields.io/badge/TrueNAS-Install%20via%20YAML-0095d5?style=for-the-badge&logo=truenas&logoColor=white" alt="TrueNAS Install via YAML" height="36"></a>&nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="License" height="36"></a>
@@ -363,6 +363,14 @@ PostgreSQL 19 with pgvector on the official image, with the data folder mapped t
 
 **[Qdrant](https://github.com/junkerderprovinz/unraid-apps/blob/main/qdrant/README.md)** · [TrueNAS YAML](apps/qdrant.yaml)<br>
 The vector database for RAG and semantic search, on the official image with storage and snapshots in appdata and a field for an API key.
+
+<br clear="all">
+
+<a id="redis"></a>
+<img src=".github/readme-icons/redis.png" width="84" align="left" alt="Redis">
+
+**[Redis](https://github.com/junkerderprovinz/unraid-apps/blob/main/redis/README.md)** · [TrueNAS YAML](apps/redis.yaml)<br>
+Redis 8 on the official image, with append-only persistence switched on and its data in appdata.
 
 <br clear="all">
 

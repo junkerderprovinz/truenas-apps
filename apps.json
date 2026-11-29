@@ -32,6 +32,7 @@
   "postgresql": {},
   "prusaslicer": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32130, "3001": 32131}},
   "qdrant": {},
+  "redis": {},
   "rustdesk": {},
   "rustfs": {},
   "seafile": {},
