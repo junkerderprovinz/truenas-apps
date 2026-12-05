@@ -16,6 +16,7 @@ services:
     restart: unless-stopped
     ports:
       - "8749:8749"
+      - "8749:8749/udp"
     volumes:
       - /mnt/tank/apps/knightloader:/data
       - /mnt/tank/downloads:/data/downloads
