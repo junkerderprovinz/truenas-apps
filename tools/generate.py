@@ -22,7 +22,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 FEED_URL = "https://github.com/junkerderprovinz/unraid-apps"
 POOL = "/mnt/tank"
-CATALOG_LINE = "*In TrueNAS's own catalog: install it under Apps, Discover Apps, without a file from here.*"
+CATALOG_LINE = "*In TrueNAS's own catalog: install them under Apps, Discover Apps, without a file from here.*"
 
 # TrueNAS runs its own apps as the apps user and group.
 SYSTEM_VALUES = {"PUID": "568", "PGID": "568"}

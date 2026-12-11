@@ -14,20 +14,28 @@
 </p>
 
 <p align="center">
-Ready-made app files for <a href="https://www.truenas.com/truenas-community-edition/">TrueNAS</a> with junkerderprovinz's containers, grouped like the profile: <b>Apps</b> (my own software), <b>Images</b> (my own image builds of third-party apps) and <b>Wrappers</b> (thin templates over an upstream image). BombVault is in TrueNAS's own catalog. Every other app is one file to paste under <b>Install via YAML</b>, and each one has been installed and started on TrueNAS 25.10.
+Ready-made app files for <a href="https://www.truenas.com/truenas-community-edition/">TrueNAS</a> with junkerderprovinz's containers, grouped like the profile: <b>Apps</b> (my own software), <b>Images</b> (my own image builds of third-party apps) and <b>Wrappers</b> (thin templates over an upstream image). BombVault and KnightLoader are in TrueNAS's own catalog. Every other app is one file to paste under <b>Install via YAML</b>, and each one has been installed and started on TrueNAS 25.10.
 </p>
 
 
 <!-- apps:start -->
 ## In the catalog
 
-*In TrueNAS's own catalog: install it under Apps, Discover Apps, without a file from here.*
+*In TrueNAS's own catalog: install them under Apps, Discover Apps, without a file from here.*
 
 <a id="bombvault"></a>
 <img src=".github/readme-icons/bombvault.png" width="84" align="left" alt="BombVault">
 
 **[BombVault](https://github.com/junkerderprovinz/bombvault#readme)** · [TrueNAS catalog](https://apps.truenas.com/catalog/bombvault_community/)<br>
 Backup and full disaster recovery for containers, VMs and the flash, powered by restic, with one-click backup and cross-server restore.
+
+<br clear="all">
+
+<a id="knightloader"></a>
+<img src=".github/readme-icons/knightloader.png" width="84" align="left" alt="KnightLoader">
+
+**[KnightLoader](https://github.com/junkerderprovinz/knightloader#readme)** · [TrueNAS catalog](https://apps.truenas.com/catalog/knightloader_community/)<br>
+Self-hosted download manager for hosters, debrid, torrents, Usenet and video, with an Android app and a browser extension.
 
 <br clear="all">
 
@@ -57,14 +65,6 @@ The most beautiful file manager you will ever run, and the only one you need: tw
 
 **[CastleParcel](https://github.com/junkerderprovinz/castleparcel#readme)** · [TrueNAS YAML](apps/castleparcel.yaml)<br>
 The big-file transfer site you know, on your own server and sealed: encrypted in your browser, with an optional owner sign-in, self-expiring share links, file requests and notes.
-
-<br clear="all">
-
-<a id="knightloader"></a>
-<img src=".github/readme-icons/knightloader.png" width="84" align="left" alt="KnightLoader">
-
-**[KnightLoader](https://github.com/junkerderprovinz/knightloader#readme)** · [TrueNAS YAML](apps/knightloader.yaml)<br>
-Self-hosted download manager for hosters, debrid, torrents, Usenet and video, with an Android app and a browser extension.
 
 <br clear="all">
 

@@ -19,7 +19,7 @@
   "gridcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32060, "3001": 32061}},
   "handbrake": {"paths": {"/watch": "/mnt/tank/media/handbrake/watch", "/output": "/mnt/tank/media/handbrake/output", "/storage": "/mnt/tank"}, "ports": {"3000": 32070, "3001": 32071}},
   "jdownloader": {"paths": {"/downloads": "/mnt/tank/downloads"}, "ports": {"3000": 32080, "3001": 32081}},
-  "knightloader": {"paths": {"/data/downloads": "/mnt/tank/downloads", "/mnt/user": "/mnt/tank"}},
+  "knightloader": {"catalog": "https://apps.truenas.com/catalog/knightloader_community/"},
   "krusader": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32090, "3001": 32091}},
   "lightcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32100, "3001": 32101}},
   "mariadb": {},
