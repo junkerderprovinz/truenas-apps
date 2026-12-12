@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/junkerderprovinz/truenas-apps/actions/workflows/generate.yml"><img src="https://img.shields.io/github/actions/workflow/status/junkerderprovinz/truenas-apps/generate.yml?branch=main&label=Generate&style=for-the-badge&logo=githubactions&logoColor=white" alt="Generate" height="36"></a>&nbsp;
-  <a href="#apps"><img src="https://img.shields.io/badge/Apps-49-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Apps" height="36"></a>&nbsp;
+  <a href="#apps"><img src="https://img.shields.io/badge/Apps-50-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Apps" height="36"></a>&nbsp;
   <a href="https://github.com/junkerderprovinz/truenas-apps/commits/main"><img src="https://img.shields.io/github/last-commit/junkerderprovinz/truenas-apps?branch=main&style=for-the-badge&logo=git&logoColor=white&label=Updated" alt="Last commit" height="36"></a>&nbsp;
   <a href="https://www.truenas.com/truenas-community-edition/"><img src="https://img.shields.io/badge/TrueNAS-Install%20via%20YAML-0095d5?style=for-the-badge&logo=truenas&logoColor=white" alt="TrueNAS Install via YAML" height="36"></a>&nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="License" height="36"></a>
@@ -347,6 +347,14 @@ The MySQL-compatible database on the official image's lts tag, with automatic up
 
 **[Milvus](https://github.com/junkerderprovinz/unraid-apps/blob/main/milvus/README.md)** · [TrueNAS YAML](apps/milvus.yaml)<br>
 The vector database for large collections, run as one container with embedded etcd and local storage, with sign-in on and everything in appdata.
+
+<br clear="all">
+
+<a id="paperclip"></a>
+<img src=".github/readme-icons/paperclip.png" width="84" align="left" alt="Paperclip">
+
+**[Paperclip](https://github.com/junkerderprovinz/unraid-apps/blob/main/paperclip/README.md)** · [TrueNAS YAML](apps/paperclip.yaml)<br>
+Runs AI agents such as Claude Code and Codex like a small company, with tickets, budgets, an org chart and a log of every run.
 
 <br clear="all">
 
