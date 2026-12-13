@@ -11,19 +11,20 @@
 
 services:
   pocket-id:
-    image: pocketid/pocket-id:v2
+    image: pocketid/pocket-id:latest
     container_name: pocket-id
     restart: unless-stopped
+    user: "0:0"
     ports:
       - "1411:1411"
     volumes:
       - /mnt/tank/apps/pocket-id:/app/data
+      - /mnt/tank/apps/pocket-id/cache:/app/cache
     environment:
       APP_URL: https://id.example.com  # required
       ENCRYPTION_KEY: ''  # required
       TRUST_PROXY: 'false'
-      PUID: "568"
-      PGID: "568"
+      ALLOW_INSECURE_CALLBACK_URLS: 'false'
       CLOUDFLARE_LOCATION_HEADERS: 'false'
       AUDIT_LOG_RETENTION_DAYS: "90"
       UI_CONFIG_DISABLED: 'false'
