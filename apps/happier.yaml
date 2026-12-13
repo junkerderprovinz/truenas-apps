@@ -1,0 +1,35 @@
+# Happier Server for TrueNAS, from junkerderprovinz/truenas-apps.
+# Paste it under Apps, Discover Apps, then Install via YAML in the menu beside
+# Custom App, and name the app happier.
+#
+# Replace tank with the name of your pool and fill in every value marked
+# "required". Docker creates the folders on the first start. Create datasets
+# for them first if you want snapshots of each one.
+#
+# Built from the Unraid template in junkerderprovinz/unraid-apps. Change the
+# template there, not this file.
+
+services:
+  happier:
+    image: happierdev/relay-server:stable
+    container_name: happier
+    restart: unless-stopped
+    user: "0:0"
+    ports:
+      - "3005:3005"
+    volumes:
+      - /mnt/tank/apps/happier:/data
+    environment:
+      HAPPIER_PUBLIC_SERVER_URL: ''  # required
+      HAPPIER_WEBAPP_URL: ''  # required
+      AUTH_ANONYMOUS_SIGNUP_ENABLED: 'true'
+      HAPPIER_INSTANCE_PING: "0"
+    labels:
+      homepage.href: ''
+      homepage.group: Tools
+      homepage.name: Happier Server
+      homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/happier/icon.png
+      homepage.description: Relay for coding agents on your phone
+      glance.name: Happier Server
+      glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/happier/icon.png
+      glance.description: Relay for coding agents on your phone

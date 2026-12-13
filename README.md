@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/junkerderprovinz/truenas-apps/actions/workflows/generate.yml"><img src="https://img.shields.io/github/actions/workflow/status/junkerderprovinz/truenas-apps/generate.yml?branch=main&label=Generate&style=for-the-badge&logo=githubactions&logoColor=white" alt="Generate" height="36"></a>&nbsp;
-  <a href="#apps"><img src="https://img.shields.io/badge/Apps-50-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Apps" height="36"></a>&nbsp;
+  <a href="#apps"><img src="https://img.shields.io/badge/Apps-51-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Apps" height="36"></a>&nbsp;
   <a href="https://github.com/junkerderprovinz/truenas-apps/commits/main"><img src="https://img.shields.io/github/last-commit/junkerderprovinz/truenas-apps?branch=main&style=for-the-badge&logo=git&logoColor=white&label=Updated" alt="Last commit" height="36"></a>&nbsp;
   <a href="https://www.truenas.com/truenas-community-edition/"><img src="https://img.shields.io/badge/TrueNAS-Install%20via%20YAML-0095d5?style=for-the-badge&logo=truenas&logoColor=white" alt="TrueNAS Install via YAML" height="36"></a>&nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="License" height="36"></a>
@@ -331,6 +331,14 @@ The HTTP/JSON document database behind Obsidian LiveSync, on the official 3.x im
 
 **[GitHub-Runner](https://github.com/junkerderprovinz/github-runner#readme)** · [TrueNAS YAML](apps/github-runner.yaml)<br>
 Self-hosted GitHub Actions runners for several repositories of a personal account in one container, removed from GitHub again when it stops.
+
+<br clear="all">
+
+<a id="happier"></a>
+<img src=".github/readme-icons/happier.png" width="84" align="left" alt="Happier">
+
+**[Happier](https://github.com/junkerderprovinz/unraid-apps/blob/main/happier/README.md)** · [TrueNAS YAML](apps/happier.yaml)<br>
+Your own relay for Happier, which lets you follow and steer Claude Code, Codex and other coding agents from your phone, end-to-end encrypted.
 
 <br clear="all">
 
