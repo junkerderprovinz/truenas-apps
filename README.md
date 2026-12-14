@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-Ready-made app files for <a href="https://www.truenas.com/truenas-community-edition/">TrueNAS</a> with junkerderprovinz's containers, grouped like the profile: <b>Apps</b> (my own software), <b>Images</b> (my own image builds of third-party apps) and <b>Wrappers</b> (thin templates over an upstream image). BombVault and KnightLoader are in TrueNAS's own catalog. Every other app is one file to paste under <b>Install via YAML</b>, and each one has been installed and started on TrueNAS 25.10.
+Ready-made app files for <a href="https://www.truenas.com/truenas-community-edition/">TrueNAS</a> with junkerderprovinz's containers, grouped like the profile: <b>Apps</b> (my own software), <b>Images</b> (my own image builds of third-party apps) and <b>Wrappers</b> (thin templates over an upstream image). BombVault, KnightLoader and ArrowLoop are in TrueNAS's own catalog. Every other app is one file to paste under <b>Install via YAML</b>, and each one has been installed and started on TrueNAS 25.10.
 </p>
 
 
@@ -31,6 +31,14 @@ Backup and full disaster recovery for containers, VMs and the flash, powered by 
 
 <br clear="all">
 
+<a id="arrowloop"></a>
+<img src=".github/readme-icons/arrowloop.png" width="84" align="left" alt="ArrowLoop">
+
+**[ArrowLoop](https://github.com/junkerderprovinz/arrowloop#readme)** · [TrueNAS catalog](https://apps.truenas.com/catalog/arrowloop_community/)<br>
+Two-way file sync that shows you the plan before it touches a file, sends deletions to a trash and stops a run that would delete too much.
+
+<br clear="all">
+
 <a id="knightloader"></a>
 <img src=".github/readme-icons/knightloader.png" width="84" align="left" alt="KnightLoader">
 
@@ -43,14 +51,6 @@ Self-hosted download manager for hosters, debrid, torrents, Usenet and video, wi
 ## Apps
 
 *My own software, built and published by junkerderprovinz. Full docs live in each app's own repository.*
-
-<a id="arrowloop"></a>
-<img src=".github/readme-icons/arrowloop.png" width="84" align="left" alt="ArrowLoop">
-
-**[ArrowLoop](https://github.com/junkerderprovinz/arrowloop#readme)** · [TrueNAS YAML](apps/arrowloop.yaml)<br>
-Two-way file sync that shows you the plan before it touches a file, sends deletions to a trash and stops a run that would delete too much.
-
-<br clear="all">
 
 <a id="cannoncommander"></a>
 <img src=".github/readme-icons/cannoncommander.png" width="84" align="left" alt="CannonCommander">
