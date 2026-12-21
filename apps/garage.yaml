@@ -25,6 +25,7 @@ services:
       DB_ENGINE: sqlite
       PUID: "568"
       PGID: "568"
+      SKIP_DATA_CHOWN: 'false'
     labels:
       homepage.href: ''
       homepage.group: Backup
