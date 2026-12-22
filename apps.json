@@ -8,6 +8,7 @@
   "couchdb": {},
   "deckcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32010, "3001": 32011}},
   "designcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32020, "3001": 32021}},
+  "desktop-goose-unleashed": {},
   "effectcraft": {"paths": {"/storage": "/mnt/tank"}, "ports": {"3000": 32030, "3001": 32031}},
   "euro-office": {},
   "excalidraw": {},

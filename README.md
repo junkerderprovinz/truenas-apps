@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/junkerderprovinz/truenas-apps/actions/workflows/generate.yml"><img src="https://img.shields.io/github/actions/workflow/status/junkerderprovinz/truenas-apps/generate.yml?branch=main&label=Generate&style=for-the-badge&logo=githubactions&logoColor=white" alt="Generate" height="36"></a>&nbsp;
-  <a href="#apps"><img src="https://img.shields.io/badge/Apps-51-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Apps" height="36"></a>&nbsp;
+  <a href="#apps"><img src="https://img.shields.io/badge/Apps-52-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Apps" height="36"></a>&nbsp;
   <a href="https://github.com/junkerderprovinz/truenas-apps/commits/main"><img src="https://img.shields.io/github/last-commit/junkerderprovinz/truenas-apps?branch=main&style=for-the-badge&logo=git&logoColor=white&label=Updated" alt="Last commit" height="36"></a>&nbsp;
   <a href="https://www.truenas.com/truenas-community-edition/"><img src="https://img.shields.io/badge/TrueNAS-Install%20via%20YAML-0095d5?style=for-the-badge&logo=truenas&logoColor=white" alt="TrueNAS Install via YAML" height="36"></a>&nbsp;
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="License" height="36"></a>
@@ -65,6 +65,14 @@ The most beautiful file manager you will ever run, and the only one you need: tw
 
 **[CastleParcel](https://github.com/junkerderprovinz/castleparcel#readme)** · [TrueNAS YAML](apps/castleparcel.yaml)<br>
 The big-file transfer site you know, on your own server and sealed: encrypted in your browser, with an optional owner sign-in, self-expiring share links, file requests and notes.
+
+<br clear="all">
+
+<a id="desktop-goose-unleashed"></a>
+<img src=".github/readme-icons/desktop-goose-unleashed.png" width="84" align="left" alt="Desktop Goose Unleashed">
+
+**[Desktop Goose Unleashed](https://github.com/junkerderprovinz/desktop-goose-unleashed#readme)** · [TrueNAS YAML](apps/desktop-goose-unleashed.yaml)<br>
+A very naughty goose and a very useful helper. She steals your mouse pointer, then gets your tasks done with the AI agent of your choice. Also available as a ghost.
 
 <br clear="all">
 
