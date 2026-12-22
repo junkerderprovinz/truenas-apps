@@ -30,7 +30,7 @@ services:
       homepage.group: Tools
       homepage.name: Desktop Goose Unleashed
       homepage.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/desktop-goose-unleashed/icon.png
-      homepage.description: A naughty goose that gets your tasks done
+      homepage.description: A naughty goose that is your AI assistant
       glance.name: Desktop Goose Unleashed
       glance.icon: https://raw.githubusercontent.com/junkerderprovinz/unraid-apps/main/desktop-goose-unleashed/icon.png
-      glance.description: A naughty goose that gets your tasks done
+      glance.description: A naughty goose that is your AI assistant
